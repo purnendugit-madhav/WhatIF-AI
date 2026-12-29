@@ -5,6 +5,11 @@ that explores hypothetical scenarios using
 multi-agent reasoning and Retrieval-Augmented
 Generation (RAG).
 
+
+**Live Demo:** [Open WhatIF AI](https://whatif-ai-rs7g.onrender.com)
+
+**Status:** Deployed | Functional | CI/CD Enabled
+
 ## Features
 
 - AI-powered scenario simulation
@@ -91,9 +96,53 @@ flowchart TD
     B --> H[Response Cache]
 ```
 
-## Deployment
+## Live Application
 
-Cloud deployment in progress.
+[Launch WhatIF AI](https://whatif-ai-rs7g.onrender.com)
+
+WhatIF AI is successfully deployed on Render
+with a cloud-hosted PostgreSQL database on Neon.
+
+The application is password-protected for
+controlled demonstration access.
+
+## Cloud Deployment Architecture
+
+| Component | Platform |
+|---|---|
+| Frontend | React.js and Vite |
+| Backend | FastAPI and Uvicorn |
+| Cloud Hosting | Render |
+| Cloud Database | Neon PostgreSQL |
+| Containerization | Docker |
+| Version Control | GitHub |
+| CI/CD | GitHub Actions |
+| AI Engine | Google Gemini |
+
+## Continuous Integration and Deployment
+
+- Automated frontend and backend testing
+- Production frontend build validation
+- Docker-based deployment
+- Automatic deployment after successful CI checks
+- Secure environment variable configuration
+- API health monitoring
+
+## Testing
+
+- 19 automated backend tests
+- 9 automated frontend tests
+- Production build validation
+- Cloud application functional testing
+
+## Deployment Limitations
+
+The application uses free-tier cloud infrastructure.
+
+- Initial requests may be slower after inactivity.
+- AI generation depends on Gemini API availability.
+- Local caches may reset after a server restart.
+- Cloud services are subject to free-tier usage limits.
 
 ## Developer
 
