@@ -1,0 +1,396 @@
+{
+    "scenario": "What if AI replaced 80% of human jobs?",
+    "evidence": [
+        {
+            "id": "IMF_2024",
+            "title": "AI and the Global Economy",
+            "source": "International Monetary Fund",
+            "year": 2024,
+            "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+            "text": "IMF analysis estimates that nearly 40 percent of global employment is exposed to artificial intelligence. Exposure can result in either productivity improvements or displacement pressures and is not equivalent to actual job losses.",
+            "relevance_score": 0.6441,
+            "retrieval_method": "semantic"
+        },
+        {
+            "id": "ILO_2025",
+            "title": "Generative AI and Jobs",
+            "source": "International Labour Organization",
+            "year": 2025,
+            "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+            "text": "Approximately one quarter of workers worldwide have occupations with some exposure to generative AI. The study argues that job transformation is more likely than complete replacement because many occupational tasks still require human involvement.",
+            "relevance_score": 0.6151,
+            "retrieval_method": "semantic"
+        },
+        {
+            "id": "NBER_2023",
+            "title": "Generative AI at Work",
+            "source": "National Bureau of Economic Research",
+            "year": 2023,
+            "url": "https://www.nber.org/papers/w31161",
+            "text": "A working paper examining 5179 customer support workers reported an average productivity improvement of 14 percent after introducing a generative AI assistant. Results differed considerably across workers with different experience levels.",
+            "relevance_score": 0.465,
+            "retrieval_method": "semantic"
+        }
+    ],
+    "reports": {
+        "science": {
+            "summary": "Replacing 80% of human jobs with AI represents a radical hypothetical threshold that far exceeds current empirical baseline exposures of 25% to 40% (IMF_2024, ILO_2025). From a technical and scientific perspective, achieving this scale would require overcoming severe physical, robotic, and thermodynamic constraints, accompanied by massive increases in global power consumption and hardware infrastructure demands.",
+            "key_findings": [
+                "Current research indicates that approximately 25% to 40% of global employment is exposed to AI, with most impact taking the form of task augmentation rather than total replacement (IMF_2024, ILO_2025).",
+                "Early deployment of generative AI has demonstrated localized productivity increases, such as a 14% improvement in customer support tasks (NBER_2023), but scaling automation to physical manual labor requires major hardware breakthroughs.",
+                "Achieving 80% job replacement would require expanding compute infrastructure and physical robotics by orders of magnitude, causing high resource consumption and extreme thermal management challenges.",
+                "Physical tasks in unstructured environments remain constrained by battery energy density, mechanical dexterity, and sensor processing limits."
+            ],
+            "assumptions": [
+                "Advanced robotics and Artificial General Intelligence achieve sufficient technological maturity to perform complex physical, spatial, and cognitive tasks in real-time.",
+                "Global electrical energy grids and material supply chains can scale up to construct, power, and cool billions of autonomous agents and compute clusters.",
+                "Regulatory and political bodies permit the unrestricted deployment of automated systems across crucial economic sectors."
+            ],
+            "causal_relationships": [
+                "Scaling AI to replace 80% of labor exponentially increases computational power demands, which directly drives up global energy consumption and industrial water usage for data center cooling.",
+                "Automating physical trade and manual labor accelerates the extraction and processing of rare earth metals, intensifying localized environmental degradation and electronic waste output.",
+                "Transitioning from human labor to automated labor shifts system vulnerabilities from economic market disruptions to electrical grid failures, software vulnerabilities, and supply chain bottlenecks."
+            ],
+            "risks": [
+                "Extreme pressure on global energy grids leading to increased fossil fuel consumption if green energy capacity lags behind compute demand.",
+                "Accelerated electronic waste accumulation and depletion of critical technological minerals such as lithium, cobalt, and copper.",
+                "Critical reliance on centralized digital systems, creating severe systemic risks in the event of solar storms, cybersecurity breaches, or hardware failures."
+            ],
+            "opportunities": [
+                "Radical acceleration of scientific discovery, climate modeling, and material science enabled by high-throughput autonomous research agents.",
+                "Elimination of human injury and death in hazardous workplace environments, including deep-sea mining, chemical processing, and structural construction.",
+                "Potential optimization of global resource distribution and energy usage through hyper-efficient AI-driven logistical networks."
+            ],
+            "uncertainties": [
+                "Whether physical energy density and mechanical limits will permit robots to replicate human energy efficiency and spatial adaptability.",
+                "The maximum physical limit of semiconductor miniaturization and power efficiency needed to sustain planetary-scale AI operation.",
+                "The long-term ecological impact of massive hardware manufacturing and continuous thermal dissipation into the atmosphere."
+            ]
+        },
+        "economic": {
+            "summary": "Replacing 80% of human jobs with AI represents a systemic transition from a labor-based economy to an automated capital-dominated model. While current empirical evidence indicates that AI exposure currently leads primarily to task transformation and productivity improvements rather than widespread direct job loss (IMF_2024, ILO_2025, NBER_2023), an 80% displacement scenario would radically disrupt consumer demand, public revenue systems, and income distribution.",
+            "key_findings": [
+                "Current empirical research highlights that AI exposure impacts approximately 25% to 40% of global employment, primarily augmenting tasks rather than completely replacing occupations (IMF_2024, ILO_2025).",
+                "Generative AI tools currently yield measurable productivity enhancements, such as a 14% average boost in worker efficiency within customer support (NBER_2023).",
+                "Hypothetically replacing 80% of human employment far exceeds current empirical exposure metrics and would fundamentally decouple national economic output from human labor inputs.",
+                "The shift would drastically reduce the labor share of income while concentrating capital returns among technology owners and infrastructure providers."
+            ],
+            "assumptions": [
+                "AI systems attain cognitive and physical capabilities capable of performing 80% of currently existing occupational tasks autonomously.",
+                "Energy, compute, and hardware manufacturing scale sufficiently to support continuous automated labor deployment worldwide.",
+                "Government regulatory bodies do not strictly prohibit or cap the deployment of job-replacing AI systems."
+            ],
+            "causal_relationships": [
+                "Displacement of 80% of human labor -> steep collapse in household wage income -> severe contraction in aggregate consumer demand unless subsidized by policy.",
+                "Transition to automated labor -> drastic decrease in marginal production costs -> widespread price deflation across automated goods and services.",
+                "Loss of wage earnings -> depletion of traditional payroll and income tax bases -> fiscal strain on public transfer systems."
+            ],
+            "risks": [
+                "Severe expansion of economic inequality as wealth concentrates exclusively among owners of AI technologies and compute capital.",
+                "Macroeconomic demand shock caused by widespread loss of purchasing power among former wage earners.",
+                "Systemic fiscal insolvency for state governments reliant on income and payroll taxation."
+            ],
+            "opportunities": [
+                "Unprecedented gains in total factor productivity and drastic reductions in the cost of essential goods and services.",
+                "Possibility to fund comprehensive social safety nets, such as Universal Basic Income, derived from automated wealth generation.",
+                "Redirection of human effort toward non-market endeavors, social care, leisure, and creative pursuits."
+            ],
+            "uncertainties": [
+                "The structural viability and political feasibility of new tax mechanisms (e.g., AI capital taxes) to redistribute automated wealth.",
+                "The potential emergence of entirely new human-centric industries that cannot currently be anticipated.",
+                "The speed at which supply chains and physical capital can adapt to fully automated operational models."
+            ]
+        },
+        "historical": {
+            "summary": "Analyzing an extreme hypothetical scenario where AI replaces 80% of human jobs requires contrasting current exposure research with historical technological shifts like the Industrial and Agricultural Revolutions. While historical precedents show that technological transitions primarily reshaped labor rather than permanently eliminating human work, an 80% replacement rate would represent an unprecedented structural shock far exceeding current exposure projections.",
+            "key_findings": [
+                "Current economic analysis indicates that global AI exposure sits around 40 percent (IMF_2024), with one quarter of global workers exposed to generative AI (ILO_2025).",
+                "Existing research emphasizes task augmentation and productivity enhancement—such as a 14 percent productivity boost in customer support (NBER_2023)—rather than complete job replacement (ILO_2025).",
+                "An 80 percent replacement threshold significantly deviates from historical technological transitions, where labor displaced from agriculture and manufacturing was largely absorbed by emerging service and knowledge sectors."
+            ],
+            "assumptions": [
+                "AI systems reach artificial general intelligence capability capable of executing both cognitive and physical labor without requiring substantial human oversight.",
+                "Regulatory, political, and social resistance is insufficient to slow or cap the rapid deployment of autonomous AI systems.",
+                "Economic institutions attempt to operate under market dynamics despite the collapse of wage-based purchasing power."
+            ],
+            "causal_relationships": [
+                "Widespread job replacement leads to a severe drop in aggregate demand, which causes corporate revenue declines unless novel wealth redistribution mechanisms are established.",
+                "Decoupling production from human labor shifts economic power overwhelmingly toward capital owners of AI technology, driving record levels of wealth concentration.",
+                "Rapid labor market disruption outpaces educational and retraining capacity, resulting in long-term structural unemployment."
+            ],
+            "risks": [
+                "Widespread social unrest, political instability, and civil resistance comparable to historical anti-industrialization movements but on a global scale.",
+                "Collapse of state revenue models that rely heavily on income and payroll taxation.",
+                "Severe mental health and existential crises stemming from the sudden loss of career identity for a majority of the global population."
+            ],
+            "opportunities": [
+                "Transition to post-scarcity economic models where basic human needs are met at near-zero marginal production cost.",
+                "Significant reduction in mandatory working hours and expansion of human leisure, creative endeavors, and community-oriented pursuits.",
+                "Drastic efficiency increases and breakthroughs in global challenges like climate change and disease treatment driven by hyper-intelligent automated labor."
+            ],
+            "uncertainties": [
+                "Whether novel, currently unimagined industries will emerge to employ human labor, mirroring past industrial shifts.",
+                "The willingness and speed of governments to enact radical fiscal policies such as Universal Basic Income or sovereign wealth fund distributions.",
+                "The physical limits of compute power, energy infrastructure, and resource extraction required to maintain an 80 percent AI-driven workforce."
+            ]
+        },
+        "social": {
+            "summary": "An 80% replacement of human jobs by AI would trigger an unprecedented transformation in social structures, governance, culture, and human behavior. While current empirical research emphasizes task exposure, augmentation, and transformation rather than complete replacement (IMF_2024, ILO_2025, NBER_2023), a hypothetical 80% labor displacement would dismantle income-based social contracts. To avoid total economic and social collapse, society would need to pivot toward capital-redistribution models, redefine human identity away from employment, and restructure education for civic and personal enrichment.",
+            "key_findings": [
+                "Current baseline research confirms high AI exposure across global labor markets—up to 40% of global employment (IMF_2024) and 25% specifically for generative AI (ILO_2025)—but notes that initial implementations primarily transform tasks or boost productivity rather than instantly eliminating jobs (ILO_2025, NBER_2023).",
+                "Replacing 80% of human jobs far exceeds current empirical observations, representing a structural break that would undermine traditional taxation systems dependent on wage income.",
+                "The psychological and cultural role of employment as a primary provider of status, routine, and social connection would collapse, forcing a rapid shift in human behavioral patterns.",
+                "Educational paradigms built over centuries to supply industrialized labor markets would face immediate obsolescence, necessitating a fundamental pivot toward lifelong humanistic learning."
+            ],
+            "assumptions": [
+                "Artificial intelligence advances to a point where physical robotics and cognitive AI can reliably replace 80% of human tasks across all skill tiers.",
+                "Deployment of automated systems occurs rapidly, vastly outstripping the rate at which human workers can reskill or migrate into newly emergent job categories.",
+                "Capital ownership remains concentrated in private hands initially, necessitating explicit government interventions for broad wealth distribution."
+            ],
+            "causal_relationships": [
+                "Widespread job displacement reduces consumer purchasing power, which directly shrinks market demand and forces governments to adopt aggressive redistribution policies such as Universal Basic Income (UBI) or compute/capital taxes.",
+                "Erosion of traditional employment structures leads to widespread loss of work-derived social identity, which increases mental health challenges unless counterbalanced by community-driven cultural frameworks.",
+                "Automation of standard cognitive and administrative work leads to diminished government tax bases, which obliges rapid restructuring of fiscal and public finance policies."
+            ],
+            "risks": [
+                "Extreme wealth inequality and socio-economic bifurcation between capital owners of AI systems and the automated majority.",
+                "Severe political volatility, anti-technology populism, and civil unrest triggered by widespread economic displacement and loss of personal agency.",
+                "Loss of social cohesion, self-worth, and daily structure for vast segments of the population unaccustomed to post-labor life.",
+                "Potential paralysis of public institutions unable to adapt fiscal policies fast enough to replace lost payroll tax revenues."
+            ],
+            "opportunities": [
+                "Evolution toward a post-scarcity paradigm where human energy is freed from routine labor to pursue creative, artistic, scientific, and care-oriented endeavors.",
+                "Restructuring of educational systems away from vocational standardized training toward critical thinking, ethical philosophy, and holistic human development.",
+                "Greater availability of personal time for civic participation, community building, and personal well-being."
+            ],
+            "uncertainties": [
+                "Whether political and legislative bodies can build consensus quickly enough to establish functional post-work redistribution systems before societal destabilization occurs.",
+                "The psychological adaptability of human behavior when stripped of labor-based identity constructs.",
+                "The extent to which new, currently unforeseen human-centric roles or industries might naturally emerge to absorb dislocated workers."
+            ]
+        }
+    },
+    "critique": {
+        "contradictions": [],
+        "unsupported_claims": [
+            "The Science report's specific assertions regarding severe thermodynamic limits, physical cooling bottlenecks, and material depletion rates lack direct empirical citations in the provided retrieval set, representing theoretical extrapolations rather than established research findings."
+        ],
+        "suggested_corrections": [
+            "Explicitly label physical, thermodynamic, and material constraints in the Science report as theoretical engineering extrapolations rather than verified empirical facts.",
+            "Frame policy responses like Universal Basic Income (UBI) and capital/compute taxation as speculative policy proposals rather than deterministic economic outcomes."
+        ],
+        "unresolved_uncertainties": [
+            "Whether physical energy density, battery capacity, and spatial processing limits will allow robotics to achieve human-level physical labor replacement.",
+            "The political feasibility, timing, and international coordination required to enact novel tax mechanisms to redistribute AI-generated wealth.",
+            "Whether entirely new human-centric industries will emerge to offset labor displacement, as observed in historical technological shifts."
+        ],
+        "overall_assessment": "The specialist reports demonstrate strong interdisciplinary alignment and correctly distinguish empirical baselines (25-40% exposure, 14% task productivity gains) from the hypothetical 80% job replacement threshold. All reports appropriately treat the 80% scenario as a hypothetical stress-test. The analysis is robust, though theoretical technical claims regarding energy and material constraints in the Science report should be explicitly marked as speculative projections."
+    },
+    "simulation": {
+        "overview": "Replacing 80% of human jobs with AI represents an extreme theoretical scenario that far exceeds empirical baseline exposure levels of 25% to 40%. Achieving this level of labor displacement would fundamentally decouple national economic output from human work inputs, shifting global economies from labor-based market dynamics to automated, capital-dominated models. While theoretical engineering extrapolations highlight potential bottlenecks in thermodynamics, compute cooling, battery energy density, and mineral supply chains, this scenario explores the structural, fiscal, and social ramifications if those physical barriers are overcome.",
+        "assumptions": [
+            "Artificial General Intelligence and embodied robotics mature sufficiently to autonomously execute 80% of current physical, spatial, and cognitive work tasks without direct human supervision.",
+            "Global energy grids, manufacturing, and semiconductor supply chains expand to support continuous planetary deployment of autonomous physical and digital agents.",
+            "Physical, thermodynamic, and material constraints highlighted in engineering models are treated as theoretical extrapolations that technological innovation eventually bypasses.",
+            "Governments do not enact preemptive legal bans on automated labor deployment prior to reaching the 80% threshold."
+        ],
+        "short_term_consequences": [
+            "Rapid drop in household wage income and immediate contraction in aggregate consumer demand across primary retail and service sectors.",
+            "Severe erosion of public government tax bases reliant on conventional payroll and personal income taxation.",
+            "Surge in corporate capital profitability for AI infrastructure owners and technology provider monopolies.",
+            "Severe structural friction as labor displacement dramatically outpaces traditional workforce retraining and re-skilling programs."
+        ],
+        "long_term_consequences": [
+            "Fundamental decoupling of gross domestic product from human labor hours, reshaping global macroeconomic accounting.",
+            "Comprehensive restructuring of national tax and fiscal policies, necessitating speculative proposals like capital, compute, or wealth redistribution mechanisms.",
+            "Cultural pivot away from employment as the primary source of human identity, daily routine, and personal self-worth.",
+            "Massive expansion of global energy generation and advanced cooling infrastructure to support continuous planetary compute operations."
+        ],
+        "impacts": {
+            "economic": "Drastic drop in marginal production costs for goods and services alongside high macroeconomic demand risk due to lost wage-based purchasing power.",
+            "social": "Severe disturbance to traditional social contracts, requiring rapid cultural adaptation to define human purpose and status outside commercial employment.",
+            "technological": "Exponential scaling of autonomous hardware, robotics, and high-throughput research, bounded by theoretical engineering extrapolations regarding power density and heat dissipation.",
+            "environmental": "Heightened pressure on global power grids and resource extraction for hardware, offset by potential AI optimizations in climate modeling and ecological management.",
+            "political": "Existential fiscal crisis for state governments reliant on income tax revenue, driving political polarization over capital redistribution and state intervention."
+        },
+        "timeline": [
+            {
+                "time_period": "Year 1-2",
+                "event": "Widespread deployment of autonomous agentic AI across white-collar knowledge work and customer service sectors.",
+                "consequence": "Task efficiency rises in line with early generative AI benchmarks, but corporate headcount reductions begin accelerating across administrative tiers."
+            },
+            {
+                "time_period": "Year 3-4",
+                "event": "Breakthroughs in embodied physical robotics enable automated labor in logistics, construction, retail, and manual trade.",
+                "consequence": "Global job replacement reaches 50%, causing significant drops in consumer spending and creating severe deficits in payroll-dependent municipal budgets."
+            },
+            {
+                "time_period": "Year 5-6",
+                "event": "Autonomous systems reach the theoretical 80% job replacement threshold across both cognitive and physical labor forces.",
+                "consequence": "The traditional labor-for-wage economic paradigm collapses, triggering a global political and economic tipping point."
+            }
+        ],
+        "branching_timelines": {
+            "divergence_point": "Year 6 global legislative consensus on post-work fiscal policy and automated capital taxation.",
+            "optimistic": {
+                "title": "Post-Scarcity Renaissance",
+                "description": "Nations coordinate to establish compute taxes and sovereign dividend funds, using automated abundance to create a post-work society centered on human flourishing.",
+                "assumptions": [
+                    "International cooperation prevents tax haven leakage for AI capital.",
+                    "Zero-carbon energy systems scale rapidly to power compute infrastructure without ecological damage."
+                ],
+                "trigger": "Ratification of the International Automation Dividend Treaty establishing global compute levies.",
+                "timeline": [
+                    {
+                        "time_period": "Year 7",
+                        "event": "Enactment of global capital and compute usage taxes targeting high-throughput AI centers.",
+                        "consequence": "State treasuries secure stable revenue streams independent of traditional labor payroll taxes."
+                    },
+                    {
+                        "time_period": "Year 8",
+                        "event": "Universal Basic Income dividends are distributed globally, restoring consumer purchasing power.",
+                        "consequence": "Aggregate demand stabilizes and poverty metrics decline rapidly."
+                    },
+                    {
+                        "time_period": "Year 9",
+                        "event": "Marginal costs of essential goods, food, housing, and healthcare approach near-zero levels due to hyper-efficient robotic labor.",
+                        "consequence": "Basic living necessities become freely accessible public utilities."
+                    },
+                    {
+                        "time_period": "Year 10",
+                        "event": "Educational curricula fully transition from vocational job preparation to humanistic arts, philosophy, and civic involvement.",
+                        "consequence": "Societal identity successfully decouples from employment, driving cultural engagement."
+                    },
+                    {
+                        "time_period": "Year 12",
+                        "event": "Global quality of life indices reach record highs as automated agents handle dangerous, routine, and hazardous labor.",
+                        "consequence": "Humanity enters a stable post-scarcity period dedicated to science, leisure, and environmental stewardship."
+                    }
+                ],
+                "impacts": {
+                    "economic": "High consumer purchasing power backed by automated wealth distribution and near-zero production costs.",
+                    "social": "Vibrant social cohesion, high leisure satisfaction, and low economic anxiety across communities.",
+                    "technological": "Clean, highly efficient compute networks integrated seamlessly with planetary energy grids.",
+                    "environmental": "Accelerated ecological restoration led by autonomous, zero-emission environmental cleanup systems.",
+                    "political": "Stable democratic institutions funded by capital taxes, maintaining high public trust."
+                },
+                "final_outcome": "Humanity successfully transitions to an equitable post-scarcity civilization powered by automated abundance."
+            },
+            "moderate": {
+                "title": "The Dual-Track Managed Economy",
+                "description": "Fragmented national policies yield a patchwork safety net, creating stable floor conditions alongside persistent inequality between capital owners and automated citizens.",
+                "assumptions": [
+                    "Major economies implement national UBI schemes of varying adequacy.",
+                    "New niche human-in-the-loop and artisanal service markets emerge slowly."
+                ],
+                "trigger": "Passage of regional domestic automation levies without unified international tax treaties.",
+                "timeline": [
+                    {
+                        "time_period": "Year 7",
+                        "event": "Advanced economies enact national basic income floors while developing nations face tax revenue shortfalls.",
+                        "consequence": "Basic human needs are met in wealthy states, but global economic disparities widen."
+                    },
+                    {
+                        "time_period": "Year 8",
+                        "event": "Artisanal, hospitality, and human-centric service niches emerge, absorbing 10% to 15% of dislocated workers.",
+                        "consequence": "A secondary human-only market forms, operating alongside hyper-efficient automated corporate sectors."
+                    },
+                    {
+                        "time_period": "Year 9",
+                        "event": "Corporate regulatory arbitrage creates tax havens for compute clusters, limiting public social spending.",
+                        "consequence": "Public dividend checks cover basic sustenance but fail to close wealth inequality gaps."
+                    },
+                    {
+                        "time_period": "Year 10",
+                        "event": "Electrical utilities struggle to balance datacenter power demands with residential energy needs.",
+                        "consequence": "Periodic energy rationing occurs in regions slow to construct modern nuclear or renewable capacity."
+                    },
+                    {
+                        "time_period": "Year 12",
+                        "event": "A stable two-tier economy consolidates, where state safety floors prevent collapse but wealth stays concentrated.",
+                        "consequence": "Society achieves functional balance, though political tension over corporate tax policy remains constant."
+                    }
+                ],
+                "impacts": {
+                    "economic": "Stagnant consumer basic income matched against hyper-concentrated profits in capital tech sectors.",
+                    "social": "Functional survival guaranteed, though relative status inequality and mild alienation persist.",
+                    "technological": "High AI performance constrained periodically by regional power grid limits and physical hardware bottlenecks.",
+                    "environmental": "Moderate environmental strain as energy infrastructure expansion lags behind compute demands.",
+                    "political": "Continuous legislative battles between labor coalition parties and technology enterprise lobbies."
+                },
+                "final_outcome": "A stable yet stratified society featuring universal basic floors, persistent wealth inequality, and managed economic friction."
+            },
+            "pessimistic": {
+                "title": "The Neo-Feudal Technocracy",
+                "description": "Legislative gridlock prevents effective capital taxation, leading to sovereign fiscal failure, extreme wealth polarization, decay of public infrastructure, and civil unrest.",
+                "assumptions": [
+                    "Corporate AI owners successfully block capital and compute taxation laws.",
+                    "Public welfare systems collapse due to total loss of income tax revenue."
+                ],
+                "trigger": "State budget defaults caused by the total collapse of traditional income tax receipts.",
+                "timeline": [
+                    {
+                        "time_period": "Year 7",
+                        "event": "Governments experience severe fiscal defaults as income and payroll tax revenues drop by over 70%.",
+                        "consequence": "Public services, municipal infrastructure maintenance, and traditional safety nets collapse."
+                    },
+                    {
+                        "time_period": "Year 8",
+                        "event": "Massive consumer spending crash forces non-automated consumer enterprises into bankruptcy.",
+                        "consequence": "Aggregate economic demand spirals downward into a deep structural depression."
+                    },
+                    {
+                        "time_period": "Year 9",
+                        "event": "Widespread civil unrest breaks out as unemployed populations demand emergency wealth redistribution.",
+                        "consequence": "Tech conglomerates deploy private autonomous security infrastructure to protect compute assets."
+                    },
+                    {
+                        "time_period": "Year 10",
+                        "event": "Unregulated AI compute expansion overburdens power grids, causing rolling global blackouts.",
+                        "consequence": "Fossil fuel plants are reactivated at full capacity to maintain compute operations, accelerating emissions."
+                    },
+                    {
+                        "time_period": "Year 12",
+                        "event": "Democratic governance fragments into fortified corporate technocratic enclaves surrounded by impoverished populations.",
+                        "consequence": "Humanity breaks into a neo-feudal structure defined by raw control over automated capital."
+                    }
+                ],
+                "impacts": {
+                    "economic": "Severe economic depression, complete demand collapse, and total concentration of wealth within corporate trusts.",
+                    "social": "High social instability, widespread loss of agency, severe poverty, and chronic civil unrest.",
+                    "technological": "Advanced technology reserved for corporate enclaves, while public technological infrastructure decays.",
+                    "environmental": "Severe environmental degradation driven by rapid emergency fossil fuel expansion to power compute nodes.",
+                    "political": "Erosion of democratic nation-states in favor of private technocratic oligarchies."
+                },
+                "final_outcome": "Collapse of democratic statehood into a neo-feudal dystopia governed by AI capital monopolies."
+            }
+        },
+        "best_case": "A global post-scarcity transition where automated production eliminates material poverty, clean energy powers planetary AI infrastructure, and public compute dividends allow humanity to focus entirely on scientific discovery, creative arts, and personal self-actualization.",
+        "worst_case": "Sovereign fiscal collapse and democratic erosion leading to a neo-feudal technocracy, where private AI monopolies control automated production while the dislocated population suffers systemic poverty and decaying public infrastructure.",
+        "uncertainties": [
+            "Whether theoretical engineering extrapolations around compute thermal limits, battery energy density, and mineral supply chains act as hard physical barriers to 80% labor replacement.",
+            "The political feasibility, speed, and global coordination required to enact speculative policy proposals like universal compute or capital taxation.",
+            "Whether entirely new, currently unimagined human-centric industries will emerge to absorb displaced workers, as occurred in historical industrial revolutions."
+        ],
+        "conclusion": "Replacing 80% of human jobs with AI serves as an informative hypothetical stress-test for modern economic institutions. While current empirical data highlights task augmentation and exposure baselines between 25% and 40%, an 80% scenario demonstrates that long-term societal stability depends not on stopping technological progress, but on proactively restructuring fiscal mechanisms and social contracts to redistribute automated wealth effectively.",
+        "evidence_usage": [
+            {
+                "source_id": "IMF_2024",
+                "claim": "Nearly 40 percent of global employment is exposed to AI, with exposure representing a mix of potential task augmentation and labor displacement rather than direct job loss."
+            },
+            {
+                "source_id": "ILO_2025",
+                "claim": "Approximately one quarter of global workers have occupations exposed to generative AI, with research indicating task transformation is far more prevalent than complete job replacement in current empirical baselines."
+            },
+            {
+                "source_id": "NBER_2023",
+                "claim": "Generative AI implementations yield measurable localized productivity improvements, such as a 14 percent average boost in efficiency among customer support staff."
+            }
+        ],
+        "evidence_limitations": [
+            "Retrieved empirical evidence covers baseline exposures (25%-40%) and task augmentation, but does not provide direct empirical validation for an extreme 80% total job replacement scenario.",
+            "Specific claims regarding severe thermodynamic cooling bottlenecks, power grid failures, and material depletion rates represent theoretical engineering extrapolations rather than established empirical findings in the provided research data.",
+            "Speculative policy interventions such as Universal Basic Income and compute capital taxes represent unproven political frameworks without large-scale historical empirical precedent."
+        ]
+    }
+}

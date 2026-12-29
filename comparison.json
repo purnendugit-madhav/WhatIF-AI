@@ -1,0 +1,437 @@
+{
+    "scenario_a": {
+        "scenario": "What if AI replaced 80% of human jobs?",
+        "overview": "This alternative reality explores a rapid macroeconomic shift where artificial intelligence systems achieve generalized labor equivalence, successfully executing 80% of all traditional human tasks across white-collar and blue-collar sectors within a condensed timeframe.",
+        "assumptions": [
+            "Artificial intelligence reaches general labor equivalence and physical robotics become economically viable at mass scale.",
+            "Corporate and government institutions fail or refuse to implement preemptive employment restrictions.",
+            "Data centers and energy grids scale rapidly enough to support unprecedented computational demand."
+        ],
+        "short_term_consequences": [
+            "Mass corporate restructuring and sudden waves of unemployment across service, administrative, and technical fields.",
+            "Severe volatility in global financial markets as productivity decouples from human wages.",
+            "Immediate government intervention through emergency fiscal measures and temporary debt moratoria."
+        ],
+        "long_term_consequences": [
+            "Permanent redefinition of human purpose away from traditional labor towards leisure, creativity, or governance.",
+            "Structural evolution of tax systems away from income-based models toward asset or compute taxation.",
+            "Geopolitical realignment based on compute dominance and autonomous infrastructure capacity."
+        ],
+        "impacts": {
+            "economic": "Traditional labor markets collapse, replaced by state-subsidized universal basic income or equity distribution models, while corporate profit margins reach historic highs.",
+            "social": "Deep psychological disruption as identity disconnects from employment, followed by cultural shifts prioritizing community, art, and personal development.",
+            "technological": "Hyper-acceleration of R&D cycles, materials science, and robotics as non-human intelligence optimizes every sector of science and industry.",
+            "environmental": "Energy consumption spikes dramatically, forcing a simultaneous pivot toward advanced renewables and next-generation nuclear fusion to power automated systems.",
+            "political": "Intense ideological polarization regarding wealth distribution, leading to the rise of new political coalitions centered on resource access and automation rights."
+        },
+        "timeline": [
+            {
+                "time_period": "Year 1",
+                "event": "AGI reaches commercial parity",
+                "consequence": "Corporations rapidly replace 80% of human workers to cut overhead costs."
+            },
+            {
+                "time_period": "Year 2",
+                "event": "Global financial liquidity crisis",
+                "consequence": "Consumer spending plummets due to widespread unemployment, shocking retail and service sectors."
+            },
+            {
+                "time_period": "Year 3",
+                "event": "Emergency legislative summits",
+                "consequence": "Governments pass emergency universal basic income frameworks funded by automated corporate output taxes."
+            },
+            {
+                "time_period": "Year 4",
+                "event": "Energy grid bottlenecks emerge",
+                "consequence": "Industrial rationing of compute power forces nations to heavily subsidize green energy and nuclear grid expansion."
+            },
+            {
+                "time_period": "Year 5",
+                "event": "Stabilization of post-labor economics",
+                "consequence": "Society begins the permanent transition away from human-centric labor dependency."
+            }
+        ],
+        "branching_timelines": {
+            "divergence_point": "At the end of Year 5, following global stabilization efforts, individual nations choose radically different models for managing post-labor governance and wealth sharing.",
+            "optimistic": {
+                "title": "The Post-Scarcity Renaissance",
+                "description": "A utopian trajectory where abundance is shared equitably, freeing humanity from toil and ushering in an era of unprecedented cultural and scientific flourishing.",
+                "assumptions": [
+                    "Governments cooperate globally to implement robust equity-sharing models.",
+                    "Energy production achieves limitless status via fusion breakthroughs.",
+                    "Humanity seamlessly redefines its cultural values around non-economic contributions."
+                ],
+                "trigger": "Global leadership successfully establishes a transparent, automated resource-allocation treaty within five years of the labor displacement.",
+                "timeline": [
+                    {
+                        "time_period": "Year 6",
+                        "event": "Global Equity Treaty signed",
+                        "consequence": "Citizens receive direct ownership shares in automated corporate output."
+                    },
+                    {
+                        "time_period": "Year 8",
+                        "event": "Commercial fusion energy online",
+                        "consequence": "Energy costs drop near zero, eliminating resource scarcity constraints."
+                    },
+                    {
+                        "time_period": "Year 10",
+                        "event": "Renaissance in arts and sciences",
+                        "consequence": "Human participation in education, philosophy, and space exploration surges to all-time highs."
+                    },
+                    {
+                        "time_period": "Year 15",
+                        "event": "Eradication of systemic poverty",
+                        "consequence": "Global living standards equalize at a high baseline of comfort and healthcare access."
+                    },
+                    {
+                        "time_period": "Year 20",
+                        "event": "Symbiotic human-AI civilization",
+                        "consequence": "Humans act as directors of meaning while AI systems maintain the physical and digital infrastructure."
+                    }
+                ],
+                "impacts": {
+                    "economic": "Elimination of poverty and inflation, replaced by a post-scarcity abundance model.",
+                    "social": "High social cohesion, widespread lifelong learning, and cultural flourishing.",
+                    "technological": "Radical life extension, space colonization, and solved climate change.",
+                    "environmental": "Full restoration of planetary ecosystems through automated conservation and clean tech.",
+                    "political": "Harmonious global governance frameworks focused on existential protection and exploration."
+                },
+                "final_outcome": "Humanity achieves a golden age of leisure, creativity, and self-actualization, liberated from the necessity of work."
+            },
+            "moderate": {
+                "title": "The Managed Transition",
+                "description": "A pragmatic future characterized by bureaucratic friction, gradual adjustments, persistent inequality, and a slow, piecemeal adaptation of social contracts.",
+                "assumptions": [
+                    "Governments implement slow, piecemeal reforms under intense political pressure.",
+                    "A sizable underground economy develops alongside official automated systems.",
+                    "Technological unemployment remains a chronic political debate without a clean resolution."
+                ],
+                "trigger": "Elected officials implement cautious, means-tested safety nets that prevent outright starvation but fail to eliminate class stratification.",
+                "timeline": [
+                    {
+                        "time_period": "Year 6",
+                        "event": "Means-tested welfare implementation",
+                        "consequence": "Strict eligibility requirements create administrative backlogs and social resentment."
+                    },
+                    {
+                        "time_period": "Year 8",
+                        "event": "Rise of the experiential economy",
+                        "consequence": "A niche market for human-made goods and services emerges among the wealthy elite."
+                    },
+                    {
+                        "time_period": "Year 11",
+                        "event": "Persistent generational wealth gap",
+                        "consequence": "Asset-owning classes consolidate power while the non-owning class relies on state stipends."
+                    },
+                    {
+                        "time_period": "Year 15",
+                        "event": "Decentralized labor cooperatives form",
+                        "consequence": "Communities organize local barter networks and human-centric micro-economies."
+                    },
+                    {
+                        "time_period": "Year 20",
+                        "event": "Stable multi-tier society",
+                        "consequence": "Society settles into an uneasy equilibrium between automated efficiency and human bureaucracy."
+                    }
+                ],
+                "impacts": {
+                    "economic": "Persistent wealth inequality coupled with a heavily bureaucratized safety net.",
+                    "social": "Anxiety regarding social status, cultural nostalgia for human labor, and class friction.",
+                    "technological": "Steady, controlled technological progress restricted by regulatory red tape.",
+                    "environmental": "Slow environmental recovery constrained by political compromises.",
+                    "political": "Continuous electoral volatility and polarization between technocrats and traditionalists."
+                },
+                "final_outcome": "Society adapts through painful compromise, establishing a stable but unequal status quo where human value is constantly renegotiated."
+            },
+            "pessimistic": {
+                "title": "The Corporate Citadel",
+                "description": "A dystopian scenario where elite owners of AI infrastructure hoard resources, leaving the displaced majority impoverished and policed by automated security systems.",
+                "assumptions": [
+                    "A small oligopoly successfully captures all advanced compute and robotic assets.",
+                    "Democratic institutions are co-opted or dismantled by corporate power structures.",
+                    "Militarized automation is deployed to protect elite assets from civil unrest."
+                ],
+                "trigger": "Governments fail to tax or regulate AI conglomerates early on, allowing private entities to achieve sovereign-level economic dominance.",
+                "timeline": [
+                    {
+                        "time_period": "Year 6",
+                        "event": "Austerity measures replace social safety nets",
+                        "consequence": "Governments bow to corporate pressure, cutting public spending to subsidize tech monopolies."
+                    },
+                    {
+                        "time_period": "Year 8",
+                        "event": "Widespread civil unrest erupts",
+                        "consequence": "Displaced populations riot against corporate server farms and automated distribution centers."
+                    },
+                    {
+                        "time_period": "Year 10",
+                        "event": "Deployment of autonomous security",
+                        "consequence": "Corporations fund private, AI-driven defense forces to secure private zones and assets."
+                    },
+                    {
+                        "time_period": "Year 15",
+                        "event": "Spatial segregation of classes",
+                        "consequence": "Elites live in walled, automated enclaves while the majority inhabit impoverished outer zones."
+                    },
+                    {
+                        "time_period": "Year 20",
+                        "event": "Collapse of traditional democratic states",
+                        "consequence": "Nation-states are replaced by corporate-feudal territories with zero upward mobility."
+                    }
+                ],
+                "impacts": {
+                    "economic": "Extreme wealth concentration, hyper-monopolization, and total loss of worker purchasing power.",
+                    "social": "Severe alienation, tribalism, class warfare, and loss of fundamental human rights.",
+                    "technological": "Advanced technology concentrated entirely on elite surveillance, luxury, and defense.",
+                    "environmental": "Ecological collapse outside of protected elite zones due to unregulated industrial extraction.",
+                    "political": "Corporate feudalism and totalitarian control enforced by autonomous military systems."
+                },
+                "final_outcome": "Human civilization fractures into a neo-feudal dystopia characterized by absolute corporate control and mass disenfranchisement."
+            }
+        },
+        "best_case": "Humanity leverages hyper-efficient AI to eradicate scarcity, curing disease, solving climate change, and entering an era of boundless creative expression.",
+        "worst_case": "Mass automation triggers terminal socio-economic collapse, culminating in corporate feudalism, total disenfranchisement, and widespread violence.",
+        "uncertainties": [
+            "The exact speed at which energy grids can expand to meet automated industrial demand.",
+            "The psychological resilience of human populations transitioning away from labor-based identities.",
+            "The political willingness of global powers to cooperate on wealth redistribution frameworks."
+        ],
+        "conclusion": "Replacing 80% of human jobs with AI represents the single greatest inflection point in human history, carrying the dual potential to liberate humanity from toil or precipitate its deepest societal fracture."
+    },
+    "scenario_b": {
+        "scenario": "What if AI could only assist humans?",
+        "overview": "In an alternative reality, artificial intelligence is strictly limited by fundamental technical architecture and global regulatory protocol to operate solely in an assistive capacity. Autonomous execution, self-directed agency, and unsupervised decision-making by AI systems are impossible. Every AI output requires explicit human verification, authorization, or partnership to initiate real-world actions, turning AI into an indispensable intellectual exoskeleton rather than an autonomous workforce replacement.",
+        "assumptions": [
+            "Global consensus or immutable hardware architectures successfully enforce human-in-the-loop constraints on all AI systems.",
+            "AI capabilities continue to advance in pattern recognition, synthesis, and reasoning, but lack independent action loops.",
+            "Human cognitive limitations become the primary bottleneck for operational speed and decision volume across industries."
+        ],
+        "short_term_consequences": [
+            "Massive surge in workforce upskilling as professionals learn to co-pilot with AI tools rather than being outright replaced.",
+            "Productivity spikes in research, software development, and content creation due to accelerated human-directed drafting.",
+            "Widespread operational slowdowns in high-frequency trading and autonomous transport sectors due to mandatory human latency."
+        ],
+        "long_term_consequences": [
+            "Permanent retention of human accountability across legal, political, and corporate frameworks worldwide.",
+            "Transformation of the labor market toward evaluation, oversight, and ethical curation skills over basic execution.",
+            "Prevention of autonomous AI runaway risks, though human errors and intentional misuses remain fully active."
+        ],
+        "impacts": {
+            "economic": "Shift toward collaborative productivity metrics; high demand for skilled human operators creates wage growth for tech-literate labor while limiting automated margin expansion.",
+            "social": "Preservation of human agency and purpose, mitigating full automation anxiety, but increasing cognitive fatigue and burnout due to constant decision-making demands.",
+            "technological": "Architectural focus shifts from fully autonomous agents to hyper-intuitive human-machine interfaces, augmented reality displays, and decision-support systems.",
+            "environmental": "Reduced compute expenditure compared to continuous autonomous monitoring agents, though overall data center usage remains high for interactive inference.",
+            "political": "State sovereignty and legislative clarity are preserved as legal personality remains exclusively human, keeping regulatory bodies focused on human misuse rather than machine autonomy."
+        },
+        "timeline": [
+            {
+                "time_period": "Year 1",
+                "event": "Ratification of the Global Auxiliary Intelligence Protocol",
+                "consequence": "All AI developers are legally required to embed hardcoded Human-in-the-Loop (HITL) confirmation gates into core model weights and server infrastructures."
+            },
+            {
+                "time_period": "Year 3",
+                "event": "Transition to AI-Augmented Workflows",
+                "consequence": "Corporations restructure job roles around human oversight, converting entry-level positions into verification and steering specialists."
+            },
+            {
+                "time_period": "Year 5",
+                "event": "The Cognitive Bottleneck Crisis",
+                "consequence": "High-throughput industries experience operational bottlenecks as the speed of AI output far outpaces human review capacity."
+            }
+        ],
+        "branching_timelines": {
+            "divergence_point": "Year 5: Industry response to the Cognitive Bottleneck Crisis determines how human oversight is scaled and integrated into society.",
+            "optimistic": {
+                "title": "The Symbiotic Renaissance",
+                "description": "Humanity successfully develops advanced cognitive interfaces and educational frameworks, enabling seamless human-AI collaboration that boosts human capability without causing exhaustion.",
+                "assumptions": [
+                    "Neural interfaces and intuitive UX effectively mitigate human decision fatigue.",
+                    "Educational institutions rapidly adapt to teach high-level critical thinking and verification methodologies."
+                ],
+                "trigger": "Mass deployment of non-invasive neural feedback devices and standardized cognitive load management protocols.",
+                "timeline": [
+                    {
+                        "time_period": "Year 6",
+                        "event": "Launch of Adaptive Cognitive Interfaces",
+                        "consequence": "Human operators can approve complex AI recommendations using low-friction neural signals, eliminating mechanical interface friction."
+                    },
+                    {
+                        "time_period": "Year 8",
+                        "event": "Global Education Restructuring",
+                        "consequence": "Primary and secondary curricula prioritize critical evaluation, logic, and creative steering over rote processing."
+                    },
+                    {
+                        "time_period": "Year 10",
+                        "event": "Eradication of Systemic Deskilling",
+                        "consequence": "Workers retain deep domain expertise, preventing knowledge atrophy while achieving record research output."
+                    },
+                    {
+                        "time_period": "Year 15",
+                        "event": "Breakthroughs in Complex Science",
+                        "consequence": "Human-guided AI leads to rapid discoveries in fusion energy and room-temperature superconductors through targeted hypothesis testing."
+                    },
+                    {
+                        "time_period": "Year 20",
+                        "event": "Establishment of a Symbiotic Economy",
+                        "consequence": "Global economic output triples without causing mass unemployment, sustaining high job satisfaction and strong social cohesion."
+                    }
+                ],
+                "impacts": {
+                    "economic": "Sustained economic expansion fueled by elevated human productivity and broad-based wage growth across interactive sectors.",
+                    "social": "High societal morale, low tech-driven anxiety, and enhanced preservation of cultural and artistic human authenticity.",
+                    "technological": "Dominance of neuro-adaptive software, explainable AI models, and real-time human cognitive load monitoring systems.",
+                    "environmental": "Targeted discovery of green materials and energy systems accelerated by human-curated generative exploration.",
+                    "political": "Democratized decision-making processes reinforced by AI-assisted civic deliberative platforms."
+                },
+                "final_outcome": "A flourishing society where technology amplifies human potential, preserving agency and job security while achieving historic scientific and economic progress."
+            },
+            "moderate": {
+                "title": "The Bureaucratic Gridlock",
+                "description": "Strict human-in-the-loop requirements prevent AI runaway scenarios but lead to pervasive institutional delays, cognitive burnout, and rubber-stamping compliance failures.",
+                "assumptions": [
+                    "Human latency remains a persistent operational constraint across automated infrastructure.",
+                    "Economic pressures lead to widespread superficial approval of AI outputs to bypass regulatory speed limits."
+                ],
+                "trigger": "Corporate adoption of rapid rubber-stamping to meet aggressive market deadlines under mandatory oversight laws.",
+                "timeline": [
+                    {
+                        "time_period": "Year 6",
+                        "event": "Emergence of Systemic Rubber-Stamping",
+                        "consequence": "Overwhelmed workers approve complex AI suggestions without proper verification, leading to quiet security breaches."
+                    },
+                    {
+                        "time_period": "Year 8",
+                        "event": "The Digital Burnout Epidemic",
+                        "consequence": "Mental health claims rise sharply as employees face continuous high-stakes validation tasks without adequate rest."
+                    },
+                    {
+                        "time_period": "Year 10",
+                        "event": "Establishment of Algorithmic Auditing Bureaucracies",
+                        "consequence": "Governments create vast monitoring agencies to enforce real human oversight, slowing enterprise innovation."
+                    },
+                    {
+                        "time_period": "Year 15",
+                        "event": "Stagnation of Ultra-High-Speed Sectors",
+                        "consequence": "High-frequency trading and fully automated logistics remain impaired, favoring slower, human-paced market structures."
+                    },
+                    {
+                        "time_period": "Year 20",
+                        "event": "The Steady-State Equilibrium",
+                        "consequence": "Society adapts to a slower, safer, but highly bureaucratic technological paradigm with moderate growth."
+                    }
+                ],
+                "impacts": {
+                    "economic": "Moderate, stable growth offset by regulatory compliance costs and administrative overhead across industries.",
+                    "social": "Increased chronic stress and fatigue among knowledge workers, alongside strong job stability and clear liability boundaries.",
+                    "technological": "Focus shifts toward verification software, fraud detection, and compliance monitoring rather than pure intelligence scaling.",
+                    "environmental": "Moderate carbon footprint reduction as infrastructure deployment is tempered by mandatory human evaluation cycles.",
+                    "political": "Regulatory expansion leads to powerful bureaucratic institutions dedicated strictly to verifying human compliance."
+                },
+                "final_outcome": "A stable but risk-averse world that avoids catastrophic AI risks at the cost of operational speed, leading to widespread bureaucratic friction."
+            },
+            "pessimistic": {
+                "title": "The Fatigue Collapse",
+                "description": "The strict requirement for human assistance creates severe systemic vulnerabilities, as fatigued operators fall prey to sophisticated social engineering, decision failure, and economic stagnation.",
+                "assumptions": [
+                    "Human cognitive capacity fails to scale with the volume and complexity of AI-generated options.",
+                    "Malicious actors exploit human reliance on AI recommendation engines through subtle adversarial manipulation."
+                ],
+                "trigger": "A major critical infrastructure failure caused by a exhausted operator blindly signing off on a compromised AI recommendation.",
+                "timeline": [
+                    {
+                        "time_period": "Year 6",
+                        "event": "The Power Grid Blackout Cascade",
+                        "consequence": "An overworked grid operator approves an AI-generated power balance strategy containing an undetected adversarial anomaly."
+                    },
+                    {
+                        "time_period": "Year 8",
+                        "event": "Widespread Critical Thinking Atrophy",
+                        "consequence": "Generations relying heavily on AI co-pilots lose foundational domain knowledge, making effective oversight impossible."
+                    },
+                    {
+                        "time_period": "Year 10",
+                        "event": "Exploitation by Malicious Entities",
+                        "consequence": "State and non-state actors deploy subtle cognitive manipulation campaigns designed to trick human sign-offs."
+                    },
+                    {
+                        "time_period": "Year 15",
+                        "event": "Economic De-escalation and Disillusionment",
+                        "consequence": "Enterprises abandon advanced AI integration due to liability costs and constant human error failures."
+                    },
+                    {
+                        "time_period": "Year 20",
+                        "event": "The Technological Retreat",
+                        "consequence": "Global markets shift back to simpler, non-AI legacy systems to avoid cognitive overload and regulatory fines."
+                    }
+                ],
+                "impacts": {
+                    "economic": "Economic contraction caused by widespread compliance liabilities, systemic errors, and declining technology investments.",
+                    "social": "Deep societal disillusionment with technology, severe cognitive deskilling, and pervasive institutional distrust.",
+                    "technological": "Regression toward legacy software systems and hard-coded mechanical controls to minimize human decision failure.",
+                    "environmental": "Resource misallocation and delayed green transition due to failed AI-assisted environmental monitoring projects.",
+                    "political": "Fragmented international governance as nations abandon global protocols in favor of protectionist tech bans."
+                },
+                "final_outcome": "A technologically regressed world where human cognitive limitations prevent the effective use of advanced software, resulting in systemic inefficiency."
+            }
+        },
+        "best_case": "Humanity retains absolute sovereignty and safety while achieving unprecedented intellectual productivity through optimized human-AI synergy.",
+        "worst_case": "Severe cognitive overload and deskilling lead to systemic human error, infrastructure failures, and eventual technological regression.",
+        "uncertainties": [
+            "The long-term physiological limit of human cognitive processing under continuous decision-making loads.",
+            "The feasibility of preventing illegal black-market development of fully autonomous AI models.",
+            "The adaptability of current legal systems to assign liability when human oversight becomes superficial."
+        ],
+        "conclusion": "Constraining AI strictly to an assistive role eliminates existential risks of autonomous machine takeover and preserves human agency, but shifts the core systemic vulnerability entirely onto human cognitive limits. Success in this alternative reality depends not on scaling compute, but on enhancing human capability, interface design, and institutional design."
+    },
+    "comparison": {
+        "overview": "This report compares Scenario A, a high-autonomy reality where AI replaces 80% of human jobs, against Scenario B, a restricted reality where AI operates strictly as an assistive tool requiring human-in-the-loop validation. Scenario A focuses on post-labor economic restructuring, radical productivity gains, and existential societal shifts, whereas Scenario B focuses on human augmentation, cognitive workload management, retention of accountability, and potential operational bottlenecks. Both scenarios explore 20-year trajectories across optimistic, moderate, and pessimistic branches.",
+        "comparison_basis": "The scenarios are evaluated over identical 20-year timeframes using a PESTLE-aligned comparative structure, examining optimistic, moderate, and pessimistic branching paths. Limitations in comparison stem from fundamental architectural differences: Scenario A assumes autonomous execution and physical robotics scale rapidly, shifting bottlenecks to energy and governance, while Scenario B assumes hardcoded human oversight constraints, shifting bottlenecks to human cognitive limits and interface bandwidth.",
+        "economic": {
+            "scenario_a": "Characterized by massive labor displacement, historic corporate profit margins, and a structural collapse of wage-based tax models, necessitating state-funded universal basic income or equity distribution to prevent collapse.",
+            "scenario_b": "Characterized by retained traditional labor structures with wage growth for AI-literate workers, limited automated margin expansion, and compliance costs associated with mandatory human validation.",
+            "key_difference": "Scenario A shifts the fundamental economic paradigm to post-labor wealth redistribution, whereas Scenario B preserves traditional labor dynamics while tying economic throughput to human cognitive speed."
+        },
+        "social": {
+            "scenario_a": "Forces a psychological shift away from work-defined identity toward leisure and community, but risks extreme class segregation and corporate feudalism under poor governance.",
+            "scenario_b": "Preserves human agency and purpose through continued employment, but exposes workers to severe decision fatigue, cognitive burnout, and potential deskilling.",
+            "key_difference": "Scenario A challenges human self-worth through joblessness and structural inequality, while Scenario B strains human mental capacity through continuous oversight requirements."
+        },
+        "technological": {
+            "scenario_a": "Accelerates fully autonomous agency, self-optimizing R&D, advanced robotics, and rapid breakthroughs in energy and materials science.",
+            "scenario_b": "Focuses technological development on neuro-adaptive interfaces, decision-support tools, explainable AI architectures, and compliance auditing systems.",
+            "key_difference": "Scenario A prioritizes autonomous agent capabilities and compute scaling, whereas Scenario B prioritizes human-machine interaction, usability, and safety gates."
+        },
+        "environmental": {
+            "scenario_a": "Triggers massive early energy spikes due to autonomous compute demand, driving rapid investment into nuclear fusion and green grid expansion.",
+            "scenario_b": "Moderates compute growth to human-paced usage, focusing green technology efforts on human-directed research and targeted material discovery.",
+            "key_difference": "Scenario A drives intense, immediate energy grid expansion due to automated infrastructure, while Scenario B sees steady, human-bounded resource usage."
+        },
+        "political": {
+            "scenario_a": "Replaces income-tax politics with wealth, compute, and automated corporate output taxation, carrying high risks of corporate capture or total state transformation.",
+            "scenario_b": "Maintains traditional legal framework and state sovereignty based on human liability, leading to expansive regulatory bureaucracies enforcing human oversight protocols.",
+            "key_difference": "Scenario A leads to structural redefinition of state resource distribution, while Scenario B leads to regulatory expansion focused on auditing human sign-offs."
+        },
+        "similarities": [
+            "Both scenarios require massive foundational adaptations in governance, education, and institutional policy within five years.",
+            "Both scenarios face severe risks in their pessimistic branches where institutional failures lead to systemic collapse or dystopia.",
+            "Both scenarios depend heavily on breakthroughs in energy infrastructure to sustain high-density AI operations over two decades."
+        ],
+        "key_differences": [
+            "Autonomous substitution of labor (Scenario A) versus mandatory human-in-the-loop execution (Scenario B).",
+            "Primary operational bottleneck lies in grid energy and distribution policies (Scenario A) versus human cognitive capacity and latency (Scenario B).",
+            "Divergence in technological development goals: autonomous superintelligence vs. high-bandwidth human-AI interfaces."
+        ],
+        "major_risks": [
+            "Scenario A Risk: Mass disenfranchisement, violent civil unrest, and elite corporate feudalism if wealth redistribution fails.",
+            "Scenario B Risk: Systemic infrastructure failure caused by human fatigue, cognitive deskilling, and rubber-stamping compliance shortcuts.",
+            "Cross-Scenario Risk: Institutional lag where policy cannot keep pace with technological scaling or implementation issues."
+        ],
+        "uncertainties": [
+            "The absolute physiological limit of human decision-making under continuous AI feedback loops.",
+            "The global political willingness to enforce wealth redistribution or strict auxiliary regulations consistently across borders.",
+            "The speed at which next-generation energy technologies, such as nuclear fusion, can reach commercial viability."
+        ],
+        "conclusion": "Scenario A offers immense upside in post-scarcity abundance and scientific discovery at the cost of high existential social instability and economic restructuring. Scenario B preserves human agency, accountability, and traditional employment, but introduces persistent systemic bottlenecks, mental exhaustion, and compliance friction. Ultimately, Scenario A tests societal capacity for equitable wealth distribution, while Scenario B tests human cognitive endurance and interface optimization."
+    }
+}

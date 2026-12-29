@@ -1,0 +1,470 @@
+
+/* Main analytics panel */
+
+.an-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+  }
+  
+  .an-panel > .panel-title {
+    margin-bottom: 0;
+  }
+  
+  .an-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+  }
+  
+  .an-section > h3 {
+    font-size: 18px;
+    font-weight: 650;
+  }
+  
+  .an-muted {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  
+  .an-kicker {
+    display: block;
+    color: #91432C;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  
+  
+  /* Statistics */
+  
+  .an-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+  
+  .an-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  
+    background: var(--sand);
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  .an-stat span {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  
+  .an-stat strong {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+  
+  
+  /* Alternative future cards */
+  
+  .an-branch-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+  
+  .an-branch-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  
+    min-width: 0;
+    background: var(--paper);
+  
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--terracotta);
+    border-radius: 10px;
+  
+    padding: 18px;
+  }
+  
+  .an-branch-card h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+  
+  .an-branch-card p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  
+  .an-branch-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: auto;
+  }
+  
+  .an-branch-meta span {
+    font-size: 11px;
+    color: var(--ink);
+    background: var(--sand);
+    border-radius: 5px;
+    padding: 5px 7px;
+  }
+  
+  .an-branch-card details {
+    border-top: 1px solid var(--line);
+    padding-top: 12px;
+  }
+  
+  .an-branch-card summary {
+    cursor: pointer;
+    font-size: 12px;
+    color: #91432C;
+    font-weight: 650;
+  }
+  
+  .an-branch-card details h4 {
+    margin: 12px 0 6px;
+    font-size: 13px;
+  }
+  
+  
+  /* Dimension filters */
+  
+  .an-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .an-filter {
+    padding: 9px 13px;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--ink);
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: background 0.2s ease;
+  }
+  
+  .an-filter:hover {
+    border-color: var(--terracotta);
+  }
+  
+  .an-filter.an-active {
+    background: var(--terracotta);
+    border-color: var(--terracotta);
+    color: white;
+  }
+  
+  
+  /* Comparative impact table */
+  
+  .an-table-scroll {
+    overflow-x: auto;
+    max-width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  
+  .an-table {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  
+  .an-table th,
+  .an-table td {
+    text-align: left;
+    vertical-align: top;
+    padding: 16px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+  }
+  
+  .an-table thead th {
+    background: var(--sand);
+    font-weight: 700;
+  }
+  
+  .an-table tbody th {
+    width: 130px;
+    color: #91432C;
+    background: var(--paper);
+  }
+  
+  .an-table tbody tr:nth-child(even) td {
+    background: #F9F5EE;
+  }
+  
+  .an-table tbody tr:last-child > * {
+    border-bottom: none;
+  }
+  
+  
+  /* Two-column analysis layout */
+  
+  .an-two-column,
+  .an-score-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  
+  .an-information,
+  .an-outcome {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  
+    min-width: 0;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  
+    padding: 20px;
+  }
+  
+  .an-information h3 {
+    font-size: 17px;
+    overflow-wrap: anywhere;
+  }
+  
+  .an-information h4 {
+    font-size: 15px;
+    color: #91432C;
+  }
+  
+  .an-information p,
+  .an-outcome p {
+    font-size: 14px;
+  }
+  
+  .an-outcome {
+    border-left: 4px solid var(--terracotta);
+    background: var(--sand);
+  }
+  
+  .an-outcome.an-worst {
+    border-left-color: var(--ink);
+    background: var(--paper);
+  }
+  
+  .an-list {
+    margin: 0;
+    padding-left: 20px;
+  }
+  
+  .an-list li {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 8px;
+  }
+  
+  
+  /* Weighted preference scores */
+  
+  .an-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  
+  .an-score-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: var(--sand);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  
+  .an-score-number {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px;
+  }
+  
+  .an-score-number strong {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+  
+  .an-score-number span {
+    font-size: 12px;
+    color: var(--muted);
+  }
+  
+  
+  /* Progress bar visualization */
+  
+  .an-progress {
+    display: block;
+    width: 100%;
+    height: 10px;
+  
+    appearance: none;
+    -webkit-appearance: none;
+  
+    border: none;
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--white);
+  
+    --bar-color: var(--terracotta);
+  }
+  
+  .an-progress-b {
+    --bar-color: var(--ink);
+  }
+  
+  .an-progress::-webkit-progress-bar {
+    background: var(--white);
+    border-radius: 8px;
+  }
+  
+  .an-progress::-webkit-progress-value {
+    background: var(--bar-color);
+    border-radius: 8px;
+  }
+  
+  .an-progress::-moz-progress-bar {
+    background: var(--bar-color);
+    border-radius: 8px;
+  }
+  
+  
+  /* Preference controls */
+  
+  .an-rating-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .an-rating-card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 18px;
+  }
+  
+  .an-rating-card h4 {
+    color: var(--ink);
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+  
+  .an-rating-controls {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 12px;
+  }
+  
+  .an-rating-controls label {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+  }
+  
+  .an-rating-controls label > span {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  .an-rating-controls select {
+    width: 100%;
+    min-width: 0;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 9px 12px;
+    color: var(--ink);
+    font-size: 13px;
+  }
+  
+  
+  /* Final analysis */
+  
+  .an-conclusion {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  
+    background: var(--sand);
+    border-left: 4px solid var(--terracotta);
+    border-radius: 9px;
+  
+    padding: 22px;
+  }
+  
+  .an-conclusion h3 {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+  
+  .an-conclusion p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  
+  .an-note {
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+  }
+  
+  
+  /* Responsive layout */
+  
+  @media (max-width: 1050px) {
+  
+    .an-branch-grid {
+      grid-template-columns: 1fr;
+    }
+  
+  }
+  
+  @media (max-width: 650px) {
+  
+    .an-stat-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .an-two-column,
+    .an-rating-controls {
+      grid-template-columns: 1fr;
+    }
+  
+    .an-score-card {
+      padding: 14px;
+    }
+  
+    .an-score-number strong {
+      font-size: 30px;
+    }
+  
+    .an-stat strong {
+      font-size: 28px;
+    }
+  
+  }
+  

@@ -1,0 +1,87 @@
+:root {
+    font-family: "Avenir Next", Avenir, "Segoe UI",
+      Arial, sans-serif;
+  
+    color: #423B33;
+    background: #FAF7F0;
+  
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  
+    --terracotta: #AC583D;
+    --clay: #D6A58B;
+    --paper: #FAF7F0;
+    --sand: #E7DFD2;
+    --ink: #423B33;
+  
+    --white: #FFFEFB;
+    --muted: #70675E;
+    --line: #DCD2C3;
+  
+    --green: #346B4C;
+    --red: #9E4035;
+  
+    --radius: 14px;
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    min-width: 320px;
+  }
+  
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+  
+  button {
+    cursor: pointer;
+  }
+  
+  button:disabled {
+    cursor: not-allowed;
+    opacity: 0.64;
+  }
+  
+  button,
+  textarea,
+  select,
+  a {
+    outline-offset: 4px;
+  }
+  
+  :focus-visible {
+    outline: 2px solid var(--terracotta);
+  }
+  
+  a {
+    color: #91432C;
+    text-underline-offset: 3px;
+  }
+  
+  h1,
+  h2,
+  h3,
+  h4,
+  p {
+    margin: 0;
+  }
+  
+  p,
+  li,
+  dd {
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+  }
+  
+  ::selection {
+    color: var(--ink);
+    background: var(--clay);
+  }

@@ -1,0 +1,27 @@
+
+[
+    {
+        "id": "ILO_2025",
+        "title": "Generative AI and Jobs",
+        "source": "International Labour Organization",
+        "year": 2025,
+        "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+        "text": "Approximately one quarter of workers worldwide have occupations with some exposure to generative AI. The study argues that job transformation is more likely than complete replacement because many occupational tasks still require human involvement."
+    },
+    {
+        "id": "IMF_2024",
+        "title": "AI and the Global Economy",
+        "source": "International Monetary Fund",
+        "year": 2024,
+        "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+        "text": "IMF analysis estimates that nearly 40 percent of global employment is exposed to artificial intelligence. Exposure can result in either productivity improvements or displacement pressures and is not equivalent to actual job losses."
+    },
+    {
+        "id": "NBER_2023",
+        "title": "Generative AI at Work",
+        "source": "National Bureau of Economic Research",
+        "year": 2023,
+        "url": "https://www.nber.org/papers/w31161",
+        "text": "A working paper examining 5179 customer support workers reported an average productivity improvement of 14 percent after introducing a generative AI assistant. Results differed considerably across workers with different experience levels."
+    }
+]

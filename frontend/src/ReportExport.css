@@ -1,0 +1,181 @@
+/* ==================================================
+   PHASE 17 - PROFESSIONAL REPORT EXPORT
+   EDITORIAL TERRACOTTA THEME
+   ================================================== */
+
+
+   .report-export {
+
+    display: flex;
+  
+    align-items: center;
+  
+    justify-content: space-between;
+  
+    flex-wrap: wrap;
+  
+    gap: 20px;
+  
+  
+    padding: 22px;
+  
+    margin: 16px 0 20px;
+  
+  
+    background: var(--sand, #E7DFD2);
+  
+    border: 1px solid var(--clay, #D6A58B);
+  
+    border-left: 4px solid var(--terracotta, #AC583D);
+  
+    border-radius: 12px;
+  
+  }
+  
+  
+  
+  .report-export-copy {
+  
+    flex: 1;
+  
+    min-width: 200px;
+  
+  }
+  
+  
+  
+  .report-export-copy h2 {
+  
+    color: var(--ink, #423B33);
+  
+    font-size: 18px;
+  
+    font-weight: 700;
+  
+    margin-bottom: 6px;
+  
+  }
+  
+  
+  
+  .report-export-copy p {
+  
+    color: var(--muted, #70675E);
+  
+    font-size: 13px;
+  
+    line-height: 1.6;
+  
+  }
+  
+  
+  
+  .report-export-button {
+  
+    padding: 13px 20px;
+  
+    background: var(--terracotta, #AC583D);
+  
+    border: 1px solid var(--terracotta, #AC583D);
+  
+    color: white;
+  
+    border-radius: 8px;
+  
+    white-space: nowrap;
+  
+    justify-content: center;
+  
+  }
+  
+  
+  
+  .report-export-button:hover:not(:disabled) {
+  
+    background: #91442E;
+  
+    border-color: #91442E;
+  
+  }
+  
+  
+  
+  .report-export-button:disabled {
+  
+    opacity: 0.65;
+  
+    cursor: wait;
+  
+  }
+  
+  
+  
+  .report-export-button span {
+  
+    font-size: 18px;
+  
+    line-height: 1;
+  
+  }
+  
+  
+  
+  /* Success message */
+  
+  .report-export-copy .report-export-success {
+  
+    color: #346B4C;
+  
+    margin-top: 8px;
+  
+    font-weight: 600;
+  
+  }
+  
+  
+  
+  /* Error message */
+  
+  .report-export-copy .report-export-error {
+  
+    color: #9E4035;
+  
+    margin-top: 8px;
+  
+    font-weight: 600;
+  
+  }
+  
+  
+  
+  /* Mobile responsiveness */
+  
+  @media (max-width: 600px) {
+  
+    .report-export {
+  
+      padding: 18px;
+  
+      gap: 14px;
+  
+      flex-direction: column;
+  
+      align-items: stretch;
+  
+    }
+  
+  
+    .report-export-copy {
+  
+      min-width: 0;
+  
+    }
+  
+  
+    .report-export-button {
+  
+      width: 100%;
+  
+    }
+  
+  }
